@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/asvaa-global-ui/static/css/main.fe7f6ccf.css",
+    "main.js": "/asvaa-global-ui/static/js/main.50fd09f2.js",
+    "static/js/453.3686752b.chunk.js": "/asvaa-global-ui/static/js/453.3686752b.chunk.js",
+    "index.html": "/asvaa-global-ui/index.html",
+    "main.fe7f6ccf.css.map": "/asvaa-global-ui/static/css/main.fe7f6ccf.css.map",
+    "main.50fd09f2.js.map": "/asvaa-global-ui/static/js/main.50fd09f2.js.map",
+    "453.3686752b.chunk.js.map": "/asvaa-global-ui/static/js/453.3686752b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fe7f6ccf.css",
+    "static/js/main.50fd09f2.js"
+  ]
+}
