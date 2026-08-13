@@ -1,15 +1,17 @@
 {
   "files": {
-    "main.css": "/asvaa-global-ui/static/css/main.fe7f6ccf.css",
-    "main.js": "/asvaa-global-ui/static/js/main.50fd09f2.js",
+    "main.css": "/asvaa-global-ui/static/css/main.f8bcb802.css",
+    "main.js": "/asvaa-global-ui/static/js/main.1a1795ed.js",
     "static/js/453.3686752b.chunk.js": "/asvaa-global-ui/static/js/453.3686752b.chunk.js",
+    "static/media/automation video.mp4": "/asvaa-global-ui/static/media/automation video.9197f9538a37421c266f.mp4",
+    "static/media/asvaa logo.jpg": "/asvaa-global-ui/static/media/asvaa logo.7329df80ad27222194f5.jpg",
     "index.html": "/asvaa-global-ui/index.html",
-    "main.fe7f6ccf.css.map": "/asvaa-global-ui/static/css/main.fe7f6ccf.css.map",
-    "main.50fd09f2.js.map": "/asvaa-global-ui/static/js/main.50fd09f2.js.map",
+    "main.f8bcb802.css.map": "/asvaa-global-ui/static/css/main.f8bcb802.css.map",
+    "main.1a1795ed.js.map": "/asvaa-global-ui/static/js/main.1a1795ed.js.map",
     "453.3686752b.chunk.js.map": "/asvaa-global-ui/static/js/453.3686752b.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.fe7f6ccf.css",
-    "static/js/main.50fd09f2.js"
+    "static/css/main.f8bcb802.css",
+    "static/js/main.1a1795ed.js"
   ]
 }
